@@ -1,0 +1,66 @@
+* {
+    margin: 0;
+    padding: 0; 
+    /* 设置为0是为了清除浏览器的默认样式，有的浏览器自带margin和padding */
+    box-sizing: border-box;
+    /* 这个是为了不改变盒模型，如果不设置的话加入padding或者margin会撑破盒子，设置之后会自动挤压content的大小。
+    目的是如果有一些样式微调不会改变盒子的布局 */
+}
+
+body {
+    background-color: #f8f8f8;
+    color:#333;
+    /* 当问到如何改善accessbility的时候其中一个就是一定要满足color radius 背景颜色和字体颜色*/
+    padding: 1rem;
+    /* px是固定死的，所以用在比较小的组建，布局的话很少会用到px, rem相对根元素（html）的默认font size来计算，是个相对单位
+    如果html的字体大小为16px，那么1rem就是1x16 */
+}
+
+header {
+    background-color: #222;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+/* 写header h1而不是直接h1是为了缩小范围，使其权重变高，不容易被override */
+header h1 {
+    margin-bottom: 0.5rem;
+}
+
+.nav-list {
+    display: flex;
+    /* 查flexbox playground, flex有一个默认的布局是水平布局：row。nav bar布局用的很多的是FLEX-GROW */
+    justify-content: center;
+    list-style: none;
+    /* 去掉ul的默认样式 */
+    gap: 1rem;
+    /* gap是flexbox和grid的一个新属性，表示子元素之间的间距 */
+    /* 以前是用margin-right来做间距的，但是最后一个元素会有问题 */
+}
+
+.nav-list a {
+    color: #fff;
+    text-decoration: none;
+    /* 去掉a标签的下划线 */
+    font-weight: 600;
+}
+
+.nav-list a:hover, 
+.nav-list a:focus {
+    outline-offset: 2px;
+    outline-color: #0077cc;
+    outline-style: solid;
+    /* hover和focus是伪类，hover是鼠标悬停，focus是键盘tab到这个元素 */
+}
+
+.hero {
+    background-color: #e0eaff;
+    padding:2rem 1rem; 
+    /* 第一个值是文字距离上下边框的距离，第二个值是左右的 */
+    margin-top: 1rem;
+    text-align: center;
+    border-radius: 8px;
+    /* border-radius是圆角 */
+}
+

@@ -1,0 +1,60 @@
+<!-- semantic a11y seo搜索引擎 -->
+<!DOCTYPE html>
+<!-- 当前页面采取html5版本来显示网页，必须在第一行，文档类型声明标签 如果问到!DOCTYPE是什么意思，
+ html要注意什么，就是要注意semantic type以及为什么会用到semantic type -->
+<!-- 加注释的快捷键是command + / 所有语言的加注释快捷键都是这个 -->
+<html lang="en"> <!-- html标签是所有网页的根标签，必须包含在所有标签的最外层
+ lang属性是用来声明当前网页的语言，en表示英文，zh表示中文 -->
+<head>
+    <meta charset="UTF-8"> 
+    <!-- 这是万国码，这句话必须写不然会乱码，还有其他的编码：GB2312简体中文 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <!-- 这句话是用来让网页在移动端上显示的更好，width=device-width表示宽度等于设备宽度 初始缩放比例是1 -->
+    <title>Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header> 
+        <h1>Tech Gear</h1>
+        <nav aria-label="Main navigation">
+            <ul class="nav-list">
+                <!-- ul下面只能放li，这是规范 li下面可以放其他的东西 -->
+                <li><a href="#">Product</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Innovative Tech Gadgets</h2>
+            <p>Explore our latest eange of tech gear designed for performance and style.</p> 
+        </section>
+
+        <section class="products" aria-label="Product list">
+            <h2>Our Products</h2>
+            <div class="products-grid">
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?ixlib=rn-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Wireless Headphones" />
+                    <h3>Wireless Headphones</h3>
+                    <p>High-quility sound with nosie cancellation.</p>
+                    <button type="button" aria-label="Buy Wireless Headphones">Buy Now</button>
+                </article>
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f?auto=format&fit=crop&w=300&q=80%22" alt="Smart Watch" />
+                    <h3>Smart Watch</h3>
+                    <p>Track your health and stay connected on the go.</p>
+                    <button type="button" aria-label="Buy Smart Watch">Buy Now</button>
+                </article>
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=300&q=80%22" alt="Portable Speaker" />
+                    <h3>Portable Speaker</h3>
+                    <p>Crystal clear sound in a compat design.</p>
+                    <button type="button" aria-label="Buy Portable Speaker">Buy Now</button>
+                </article>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
