@@ -19,9 +19,11 @@
         <nav aria-label="Main navigation">
             <ul class="nav-list">
                 <!-- ul下面只能放li，这是规范 li下面可以放其他的东西 -->
-                <li><a href="#">Product</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Contact</a></li>
+                <!-- 以下都是一些錨链接 -->
+                <li><a href="#products">Product</a></li>
+                <!-- herf里面的内容必须对应section中id的内容，这样才会有跳转的效果 -->
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
@@ -32,7 +34,7 @@
             <p>Explore our latest eange of tech gear designed for performance and style.</p> 
         </section>
 
-        <section class="products" aria-label="Product list">
+        <section id="products" class="products" aria-label="Product list">
             <h2>Our Products</h2>
             <div class="products-grid">
                 <article class="card">
@@ -55,6 +57,33 @@
                 </article>
             </div>
         </section>
+
+        <section id="about" class="about" aria-label="About Tech Gear">
+            <h2>About Us</h2>
+            <p>We are passionate about creating innovation tech products that enhance your lifestyle.</p>
+        </section>
+
+        <section id="contact" class="contact" aria-label="Contact Heading">
+            <h2>Get in Touch</h2>
+            <p>Have a question or want to work together? Send us a message below and we'll get back to you!</p>
+            <form class="contact-form" aria-label="Contact form">
+                <label for="name">Name</label>
+                <input type="text" name="name" id="name"/>
+                <div>
+                    <label for="male">Male</label>
+                    <input type="radio" value="male" name="gender" id="male"/>
+                    <label for="female">Female</label>
+                    <input type="radio" value="female" name="gender" id="female"/>
+                </div>
+                <label for="message">Message</label>
+                <textarea name="message" id="message"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
     </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 Tech Gear. All rights reserved.</p>
+    </footer>
 </body>
 </html>
